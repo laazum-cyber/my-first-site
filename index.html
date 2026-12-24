@@ -3,23 +3,36 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>موقعي الأول</title>
+  <title>تعاليم الإسلام</title>
   <style>
-    body { font-family: sans-serif; text-align: center; padding: 40px; background: #eef6ff; }
-    h1 { color: #1d4ed8; }
-    button { font-size: 20px; padding: 12px 24px; border: 0; border-radius: 12px; background: #1d4ed8; color: white; }
+    body { font-family: sans-serif; background: #f3f8f4; margin: 0; padding: 20px; line-height: 2; }
+    h1, h2 { color: #14633a; }
+    header { text-align: center; }
+    section { background: white; color: #222; border-radius: 12px; padding: 10px 20px; margin-bottom: 16px; }
   </style>
 </head>
 <body>
-  <h1>مرحباً بكم في موقعي! 👋</h1>
-  <button onclick="count()">اضغط هنا</button>
-  <p id="result">لم تضغط بعد.</p>
-  <script>
-    let clicks = 0;
-    function count() {
-      clicks = clicks + 1;
-      document.getElementById("result").textContent = "عدد الضغطات: " + clicks;
-    }
-  </script>
+  <header>
+    <h1>🌙 تعاليم الإسلام</h1>
+    <p>﴿وَقُل رَّبِّ زِدْنِي عِلْمًا﴾ [طه: 114]</p>
+  </header>
+  <section>
+    <h2>أركان الإسلام</h2>
+    <ol>
+      <li>شهادة أن لا إله إلا الله وأن محمداً رسول الله</li>
+      <li>إقامة الصلاة</li>
+      <li>إيتاء الزكاة</li>
+      <li>صوم رمضان</li>
+      <li>حج البيت لمن استطاع إليه سبيلاً</li>
+    </ol>
+  </section>
+  <section>
+    <h2>أركان الإيمان</h2>
+    <p>الإيمان بالله، وملائكته، وكتبه، ورسله، واليوم الآخر، والقدر خيره وشره.</p>
+  </section>
+  <section>
+    <h2>حديث شريف</h2>
+    <p>قال رسول الله ﷺ: «إنما الأعمال بالنيات» (متفق عليه).</p>
+  </section>
 </body>
 </html>

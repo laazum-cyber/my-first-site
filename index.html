@@ -1,38 +1,77 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>تعاليم الإسلام</title>
-  <style>
-    body { font-family: sans-serif; background: #f3f8f4; margin: 0; padding: 20px; line-height: 2; }
-    h1, h2 { color: #14633a; }
-    header { text-align: center; }
-    section { background: white; color: #222; border-radius: 12px; padding: 10px 20px; margin-bottom: 16px; }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>تعاليم الإسلام</title>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=Tajawal:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--night:#0d2b45;--tile:#14706f;--gold:#d9a93a;--paper:#f6f8f7;--ink:#16252e}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Tajawal,sans-serif;background:var(--paper);color:var(--ink);line-height:1.9;font-size:17px}
+h1,h2,.ayah{font-family:Amiri,serif}
+nav{position:sticky;top:0;z-index:2;background:var(--night);display:flex;gap:18px;justify-content:center;padding:10px;flex-wrap:wrap}
+nav a{color:#fff;text-decoration:none}
+header{background:var(--night);color:#fff;text-align:center;padding:36px 20px 0}
+header h1{font-size:2.6rem;margin:0;line-height:1.5}
+.ayah{font-size:1.5rem;color:var(--gold);margin:8px 0 28px}
+.arch{max-width:420px;margin:0 auto;background:var(--paper);color:var(--ink);border-radius:220px 220px 0 0;border:4px solid var(--gold);border-bottom:0;padding:70px 24px 24px}
+.arch b{display:block;font-size:1.3rem;color:var(--tile)}
+main{max-width:720px;margin:auto;padding:0 20px}
+section{padding:32px 0;border-bottom:1px solid #d5dedc;scroll-margin-top:56px}
+h2{color:var(--tile);font-size:2rem;margin:0 0 12px}
+details{border-bottom:1px solid #d5dedc;padding:8px 0}
+summary{font-weight:700;cursor:pointer}
+.tasbih{text-align:center}
+#count{width:180px;height:180px;border-radius:50%;border:8px double var(--gold);background:var(--tile);color:#fff;font:700 3rem Tajawal,sans-serif;cursor:pointer}
+select,.reset{font:inherit;padding:6px 14px;margin:10px;border-radius:8px;border:1px solid var(--tile);background:#fff;color:var(--ink)}
+footer{text-align:center;padding:28px;background:var(--night);color:#fff}
+</style>
 </head>
 <body>
-  <header>
-    <h1>🌙 تعاليم الإسلام</h1>
-    <p>﴿وَقُل رَّبِّ زِدْنِي عِلْمًا﴾ [طه: 114]</p>
-  </header>
-  <section>
-    <h2>أركان الإسلام</h2>
-    <ol>
-      <li>شهادة أن لا إله إلا الله وأن محمداً رسول الله</li>
-      <li>إقامة الصلاة</li>
-      <li>إيتاء الزكاة</li>
-      <li>صوم رمضان</li>
-      <li>حج البيت لمن استطاع إليه سبيلاً</li>
-    </ol>
-  </section>
-  <section>
-    <h2>أركان الإيمان</h2>
-    <p>الإيمان بالله، وملائكته، وكتبه، ورسله، واليوم الآخر، والقدر خيره وشره.</p>
-  </section>
-  <section>
-    <h2>حديث شريف</h2>
-    <p>قال رسول الله ﷺ: «إنما الأعمال بالنيات» (متفق عليه).</p>
-  </section>
+<nav><a href="#arkan">الأركان</a><a href="#salah">الوضوء والصلاة</a><a href="#adhkar">الأذكار</a><a href="#tasbih">المسبحة</a></nav>
+<header>
+<h1>تعاليم الإسلام</h1>
+<p class="ayah">﴿وَقُل رَّبِّ زِدْنِي عِلْمًا﴾ [طه: 114]</p>
+<div class="arch"><b>حديث شريف</b>«خيركم من تعلم القرآن وعلمه»<br><small>رواه البخاري</small></div>
+</header>
+<main>
+<section id="arkan">
+<h2>أركان الإسلام</h2>
+<details open><summary>الشهادتان</summary>شهادة أن لا إله إلا الله وأن محمداً رسول الله.</details>
+<details><summary>الصلاة</summary>خمس صلوات: الفجر والظهر والعصر والمغرب والعشاء.</details>
+<details><summary>الزكاة</summary>حق واجب في المال إذا بلغ النصاب وفق شروطه.</details>
+<details><summary>صوم رمضان</summary>الإمساك عن المفطرات من طلوع الفجر إلى غروب الشمس بنية.</details>
+<details><summary>الحج</summary>قصد بيت الله الحرام لمن استطاع إليه سبيلاً.</details>
+<h2 style="margin-top:28px">أركان الإيمان</h2>
+<p>الإيمان بالله، وملائكته، وكتبه، ورسله، واليوم الآخر، والقدر خيره وشره.</p>
+</section>
+<section id="salah">
+<h2>صفة الوضوء</h2>
+<ol><li>النية والتسمية</li><li>غسل الكفين</li><li>المضمضة والاستنشاق</li><li>غسل الوجه</li><li>غسل اليدين إلى المرفقين</li><li>مسح الرأس والأذنين</li><li>غسل الرجلين إلى الكعبين</li></ol>
+<h2>صفة الصلاة باختصار</h2>
+<ol><li>استقبال القبلة والنية وتكبيرة الإحرام</li><li>قراءة الفاتحة</li><li>الركوع ثم الرفع منه</li><li>السجود مرتين بينهما جلوس</li><li>التشهد الأخير ثم التسليم</li></ol>
+</section>
+<section id="adhkar">
+<h2>أذكار مختارة</h2>
+<details><summary>عند الأكل</summary>«بسم الله»، وبعده «الحمد لله».</details>
+<details><summary>عند النوم</summary>«باسمك اللهم أموت وأحيا».</details>
+<details><summary>عند الاستيقاظ</summary>«الحمد لله الذي أحيانا بعد ما أماتنا وإليه النشور».</details>
+</section>
+<section id="tasbih" class="tasbih">
+<h2>المسبحة</h2>
+<select id="dhikr" aria-label="اختر الذكر"><option>سبحان الله</option><option>الحمد لله</option><option>الله أكبر</option><option>أستغفر الله</option></select><br>
+<button id="count" aria-label="عدّ">0</button><br>
+<button class="reset" id="reset">ابدأ من الصفر</button>
+</section>
+</main>
+<footer>موقع تعليمي، نسأل الله أن ينفع به</footer>
+<script>
+let n=0;
+const c=document.getElementById("count");
+c.onclick=()=>c.textContent=++n;
+document.getElementById("reset").onclick=document.getElementById("dhikr").onchange=()=>{n=0;c.textContent=0};
+</script>
 </body>
 </html>

@@ -7,10 +7,19 @@
   <style>
     body { font-family: sans-serif; text-align: center; padding: 40px; background: #eef6ff; }
     h1 { color: #1d4ed8; }
+    button { font-size: 20px; padding: 12px 24px; border: 0; border-radius: 12px; background: #1d4ed8; color: white; }
   </style>
 </head>
 <body>
   <h1>مرحباً بكم في موقعي! 👋</h1>
-  <p>هذه أول صفحة أصنعها.</p>
+  <button onclick="count()">اضغط هنا</button>
+  <p id="result">لم تضغط بعد.</p>
+  <script>
+    let clicks = 0;
+    function count() {
+      clicks = clicks + 1;
+      document.getElementById("result").textContent = "عدد الضغطات: " + clicks;
+    }
+  </script>
 </body>
 </html>
